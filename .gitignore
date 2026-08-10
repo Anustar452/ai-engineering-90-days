@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# PyCharm / IntelliJ
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local data
+*.txt
+*.json
