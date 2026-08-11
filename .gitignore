@@ -8,6 +8,16 @@
 __pycache__/
 *.pyc
 
-# Local data
-*.txt
-*.json
+# Virtual environment
+venv/
+
+# Secrets
+.env
+
+# Local application data
+Python/notes.txt
+Python/diary.txt
+Python/log.txt
+Python/lo.txt
+Python/first.txt
+Python/todos..json
