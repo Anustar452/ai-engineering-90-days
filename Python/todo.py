@@ -92,7 +92,7 @@ def main():
             break
 
         else:
-            print("Invalid choice.")
+            print("Invalid choice on main.")
 
 if __name__ == "__main__":
     main()
