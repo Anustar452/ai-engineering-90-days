@@ -56,10 +56,13 @@ class TodoList:
         for i, task in enumerate(self.tasks, 1):
             print(f"{i}. {task}")
 
+    def search(self, keyword):
+        return [t for t in self.tasks if keyword.lower() in t.title.lower()]
+
 def main():
     todos = TodoList()
     while True:
-        print("\n(A)dd (L)ist (C)omplete (D)elete (Q)uit")
+        print("\n(A)dd (L)ist (C)omplete (S)earch (D)elete (Q)uit")
         choice = input("> ").upper()
 
         if choice == "A":
@@ -72,6 +75,12 @@ def main():
                 print("Marked done.")
             except (ValueError, IndexError) as e:
                 print(f"Error: {e}")
+        elif choice == "S":
+            if todos.search(input("Task keyword: ")):
+                print("Found task.")
+                return
+            print("Task not found.")
+
         elif choice == "D":
             try:
                 removed = todos.delete(int(input("Task number to remove: "))-1)
