@@ -15,7 +15,7 @@ class Task:
         return f"{self.title}: {status}"
 
 class TodoList:
-    def __init__(self, filename = "todos..json"):
+    def __init__(self, filename = "todos.json"):
         self.filename = filename
         self.tasks = self.load()
 
